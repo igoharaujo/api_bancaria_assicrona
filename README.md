@@ -1,4 +1,4 @@
-# API Bancária Assíncrona
+# API Bancária Assíncrona: Desafio DIO
 
 API RESTful assíncrona construída com **FastAPI** para gerenciamento de contas correntes e transações bancárias, com autenticação via **JWT**.
 
